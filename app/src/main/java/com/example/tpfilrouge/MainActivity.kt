@@ -99,8 +99,9 @@ class MainActivity : ComponentActivity() {
                             modifier = Modifier.padding(innerPadding)
                         )
                     } else {
-                        ProductCatalogScreen(
+                        ProductCatalogContainer(
                             products = sampleProducts(),
+                            categories = sampleCategories(),
                             onProductClick = { selectedProduct = it },
                             modifier = Modifier.padding(innerPadding)
                         )
