@@ -10,6 +10,7 @@ Les données sont pour l'instant **locales** (définies dans le code). Ce fichie
 - **Interactivité locale du catalogue** : recherche par titre, marque ou catégorie, filtre « en stock uniquement », nombre de résultats et favoris.
 - **State Hoisting** : `ProductCatalogScreen` (stateless) reçoit les valeurs et remonte les événements.
 - **ViewModel** : `ProductCatalogViewModel` possède désormais les états, la liste filtrée et les actions du catalogue ; `ProductCatalogContainer` le relie à `ProductCatalogScreen`.
+- **StateFlow** : le ViewModel expose un seul `StateFlow<ProductCatalogUiState>`, mis à jour avec `update` et `copy`, que le container observe avec `collectAsState()`.
 - **Écran de détail produit** (`ProductDetailScreen`) : image, titre, marque, catégorie, prix et remise, note, stock et livraison, description, garantie, bouton « Ajouter au panier ».
 - **Navigation simple** : le bouton « Voir le produit » d'une carte ouvre le détail de ce produit, et le bouton retour revient au catalogue. Il s'agit d'un simple état (`selectedProduct`), pas encore de Navigation Compose.
 - **Thème Material 3** : palettes claire et sombre, typographie et formes personnalisées, appliquées à toute l'application. Les couleurs dynamiques (Material You) sont désactivées.
