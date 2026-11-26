@@ -7,6 +7,7 @@ Les données sont pour l'instant **locales** (définies dans le code). Ce fichie
 ## Fonctionnalités actuelles
 
 - **Catalogue de produits** (`ProductCatalogScreen`) : écran de lancement. Un `LazyColumn` affiche un titre, une description, une ligne de catégories (`LazyRow`) et quatre produits sous forme de cartes.
+- **Interactivité locale du catalogue** : recherche par titre, marque ou catégorie, filtre « en stock uniquement », nombre de résultats et favoris. Les états utilisent `rememberSaveable` et la liste filtrée est calculée avec `remember`.
 - **Écran de détail produit** (`ProductDetailScreen`) : image, titre, marque, catégorie, prix et remise, note, stock et livraison, description, garantie, bouton « Ajouter au panier ».
 - **Navigation simple** : le bouton « Voir le produit » d'une carte ouvre le détail de ce produit, et le bouton retour revient au catalogue. Il s'agit d'un simple état (`selectedProduct`), pas encore de Navigation Compose.
 - **Thème Material 3** : palettes claire et sombre, typographie et formes personnalisées, appliquées à toute l'application. Les couleurs dynamiques (Material You) sont désactivées.
