@@ -100,8 +100,6 @@ class MainActivity : ComponentActivity() {
                         )
                     } else {
                         ProductCatalogContainer(
-                            products = sampleProducts(),
-                            categories = sampleCategories(),
                             onProductClick = { selectedProduct = it },
                             modifier = Modifier.padding(innerPadding)
                         )
